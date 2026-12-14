@@ -19,7 +19,7 @@ android {
 
     defaultConfig {
         applicationId = "com.rve.systemmonitor"
-        minSdk = 34
+        minSdk = 33
         targetSdk = 37
         versionCode = 11
         versionName = "1.1"
